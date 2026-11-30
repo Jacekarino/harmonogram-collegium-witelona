@@ -1160,13 +1160,6 @@
         ],
         "Czwartek 2026-12-03": [
             {
-                "time": "08:15-09:45",
-                "class_name": "Planowanie fizjoterapii w chorobach wewnętrznych (wyk)",
-                "short_name": "Pfwcw (wyk)",
-                "teacher": "dr  Barbara Cieślik",
-                "room": "A14"
-            },
-            {
                 "time": "10:00-11:30",
                 "class_name": "Metody specj. fizj. - met. reedukacji posturalnej, reed. nerwowo-mięśn., neuroreh., terapii neuroroz (wyk)",
                 "short_name": "Msf-mrprnntn (wyk)",
@@ -1375,6 +1368,13 @@
                 "short_name": "Tp (ćw)",
                 "teacher": "mgr Anna Czapulak-Jabłońska",
                 "room": "A324"
+            },
+            {
+                "time": "13:30-15:00",
+                "class_name": "Planowanie fizjoterapii w chorobach wewnętrznych (wyk)",
+                "short_name": "Pfwcw (wyk)",
+                "teacher": "dr  Barbara Cieślik",
+                "room": "A14"
             }
         ],
         "Czwartek 2026-12-17": [
