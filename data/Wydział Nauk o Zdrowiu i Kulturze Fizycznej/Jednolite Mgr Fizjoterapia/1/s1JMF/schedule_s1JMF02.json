@@ -1112,13 +1112,6 @@
         ],
         "Czwartek 2026-12-03": [
             {
-                "time": "08:15-09:45",
-                "class_name": "Anatomia (prawidłowa i funkcjonalna) (ćw)",
-                "short_name": "A(if (ćw)",
-                "teacher": "dr Monika Stanaszek",
-                "room": "C322"
-            },
-            {
                 "time": "10:00-11:30",
                 "class_name": "Praca opiekuńczo-wychowawcza na obozach i koloniach* (wyk)",
                 "short_name": "Ponoik (wyk)",
@@ -1515,6 +1508,13 @@
                 "short_name": "Samoo (ćw)",
                 "teacher": "mgr Łukasz Stawarz",
                 "room": "A33"
+            },
+            {
+                "time": "13:30-15:00",
+                "class_name": "Anatomia (prawidłowa i funkcjonalna) (ćw)",
+                "short_name": "A(if (ćw)",
+                "teacher": "dr Monika Stanaszek",
+                "room": "C14"
             },
             {
                 "time": "15:15-16:45",
