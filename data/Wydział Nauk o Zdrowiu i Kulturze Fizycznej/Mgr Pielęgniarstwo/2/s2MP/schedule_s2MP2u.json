@@ -811,13 +811,6 @@
                 "short_name": "Oietwcp (wyk)",
                 "teacher": "mgr Anna Filipienko",
                 "room": "A245"
-            },
-            {
-                "time": "19:00-20:30",
-                "class_name": "Poradnictwo w pielęgniarstwie (ćw)",
-                "short_name": "Pwp (ćw)",
-                "teacher": "dr n. med. Joanna Żółtańska",
-                "room": "A144"
             }
         ],
         "Środa 2026-12-09": [
@@ -1157,6 +1150,13 @@
                 "short_name": "2Zopwo (wyk)",
                 "teacher": "dr hab. n. med. Jerzy Błaszczuk",
                 "room": "A144"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Poradnictwo w pielęgniarstwie (ćw)",
+                "short_name": "Pwp (ćw)",
+                "teacher": "dr n. med. Joanna Żółtańska",
+                "room": "C113"
             }
         ],
         "Niedziela 2027-01-10": [

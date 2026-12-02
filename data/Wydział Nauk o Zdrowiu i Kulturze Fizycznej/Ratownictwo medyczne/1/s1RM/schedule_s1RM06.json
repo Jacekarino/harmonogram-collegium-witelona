@@ -1268,7 +1268,7 @@
                 "class_name": "Podstawowe zabiegi medyczne (wyk)",
                 "short_name": "Pzm (wyk)",
                 "teacher": "dr n. med. Joanna Żółtańska",
-                "room": "A36"
+                "room": "E2"
             },
             {
                 "time": "15:15-16:45",
@@ -1456,6 +1456,22 @@
                 "room": "A212"
             }
         ],
+        "Czwartek 2026-12-10": [
+            {
+                "time": "10:00-11:30",
+                "class_name": "Współpraca i komunikacja w zespole (ćw)",
+                "short_name": "Wikwz (ćw)",
+                "teacher": "dr Katarzyna Lisowska",
+                "room": "A245"
+            },
+            {
+                "time": "11:45-13:15",
+                "class_name": "Współpraca i komunikacja w zespole (ćw)",
+                "short_name": "Wikwz (ćw)",
+                "teacher": "dr Katarzyna Lisowska",
+                "room": "A245"
+            }
+        ],
         "Piątek 2026-12-11": [
             {
                 "time": "08:15-09:45",
@@ -1503,20 +1519,6 @@
             }
         ],
         "Środa 2026-12-16": [
-            {
-                "time": "08:15-09:45",
-                "class_name": "Współpraca i komunikacja w zespole (ćw)",
-                "short_name": "Wikwz (ćw)",
-                "teacher": "dr Katarzyna Lisowska",
-                "room": "C322"
-            },
-            {
-                "time": "10:00-11:30",
-                "class_name": "Współpraca i komunikacja w zespole (ćw)",
-                "short_name": "Wikwz (ćw)",
-                "teacher": "dr Katarzyna Lisowska",
-                "room": "C322"
-            },
             {
                 "time": "11:45-13:15",
                 "class_name": "Etyka zawodowa ratownika medycznego (wyk)",

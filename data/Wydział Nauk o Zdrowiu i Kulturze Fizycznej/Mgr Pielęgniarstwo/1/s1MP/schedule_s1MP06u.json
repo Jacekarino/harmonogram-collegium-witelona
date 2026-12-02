@@ -715,20 +715,6 @@
                 "short_name": "Dm (ćw)",
                 "teacher": "mgr Barbara Golicz",
                 "room": "A14"
-            },
-            {
-                "time": "17:00-18:30",
-                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
-                "short_name": "Oietwcp (ćw)",
-                "teacher": "dr n. med. Joanna Żółtańska",
-                "room": "A13"
-            },
-            {
-                "time": "18:45-20:15",
-                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
-                "short_name": "Oietwcp (ćw)",
-                "teacher": "dr n. med. Joanna Żółtańska",
-                "room": "A13"
             }
         ],
         "Czwartek 2026-12-03": [
@@ -1015,6 +1001,20 @@
                 "short_name": "Zzr (zp)",
                 "teacher": "mgr Dorota Zajdel",
                 "room": "A117 (MCSM-ALS/BLS)"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
+                "short_name": "Oietwcp (ćw)",
+                "teacher": "dr n. med. Joanna Żółtańska",
+                "room": "A245"
+            },
+            {
+                "time": "18:45-20:15",
+                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
+                "short_name": "Oietwcp (ćw)",
+                "teacher": "dr n. med. Joanna Żółtańska",
+                "room": "A245"
             }
         ],
         "Sobota 2026-12-19": [

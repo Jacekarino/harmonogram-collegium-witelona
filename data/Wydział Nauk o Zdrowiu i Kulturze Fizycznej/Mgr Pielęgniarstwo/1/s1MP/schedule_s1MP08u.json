@@ -710,20 +710,6 @@
                 "short_name": "Dm (ćw)",
                 "teacher": "mgr Barbara Golicz",
                 "room": "A14"
-            },
-            {
-                "time": "17:00-18:30",
-                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
-                "short_name": "Oietwcp (ćw)",
-                "teacher": "dr n. med. Joanna Żółtańska",
-                "room": "A13"
-            },
-            {
-                "time": "18:45-20:15",
-                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
-                "short_name": "Oietwcp (ćw)",
-                "teacher": "dr n. med. Joanna Żółtańska",
-                "room": "A13"
             }
         ],
         "Czwartek 2026-12-03": [
@@ -993,6 +979,22 @@
                 "class_name": "Zarządzanie w praktyce zawodowej pielęgniarki (zp)",
                 "short_name": "Zwpzp (zp)",
                 "teacher": "mgr Beata Łabowicz",
+                "room": "A245"
+            }
+        ],
+        "Piątek 2026-12-18": [
+            {
+                "time": "17:00-18:30",
+                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
+                "short_name": "Oietwcp (ćw)",
+                "teacher": "dr n. med. Joanna Żółtańska",
+                "room": "A245"
+            },
+            {
+                "time": "18:45-20:15",
+                "class_name": "Opieka i edukacja terapeutyczna w chorobach przewlekłych (ćw)",
+                "short_name": "Oietwcp (ćw)",
+                "teacher": "dr n. med. Joanna Żółtańska",
                 "room": "A245"
             }
         ],

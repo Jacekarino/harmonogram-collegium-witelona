@@ -1274,13 +1274,6 @@
         ],
         "Czwartek 2026-12-03": [
             {
-                "time": "08:15-09:45",
-                "class_name": "Kliniczne podstawy fizjoterapii w psychiatriiind (wyk)",
-                "short_name": "Kpfwpind (wyk)",
-                "teacher": "dr Monika Wierzbicka",
-                "room": "A212"
-            },
-            {
                 "time": "10:00-11:30",
                 "class_name": "Fizjoterapia kliniczna w chirurgii (zp)",
                 "short_name": "Fkwc (zp)",
@@ -1303,13 +1296,6 @@
             }
         ],
         "Piątek 2026-12-04": [
-            {
-                "time": "08:15-09:45",
-                "class_name": "Kliniczne podstawy fizjoterapii w psychiatriiind (wyk)",
-                "short_name": "Kpfwpind (wyk)",
-                "teacher": "dr Monika Wierzbicka",
-                "room": "A36"
-            },
             {
                 "time": "10:00-11:30",
                 "class_name": "Fizjoterapia kliniczna w kardiologii i kardiochirurgii (wyk)",
@@ -1471,6 +1457,20 @@
                 "short_name": "Fkwkik (zp)",
                 "teacher": "mgr Ewelina Andrusiak",
                 "room": "Szpital_Leg_08"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Kliniczne podstawy fizjoterapii w psychiatriiind (wyk)",
+                "short_name": "Kpfwpind (wyk)",
+                "teacher": "dr Monika Wierzbicka",
+                "room": "C125"
+            },
+            {
+                "time": "18:45-20:15",
+                "class_name": "Kliniczne podstawy fizjoterapii w psychiatriiind (wyk)",
+                "short_name": "Kpfwpind (wyk)",
+                "teacher": "dr Monika Wierzbicka",
+                "room": "C125"
             }
         ],
         "Piątek 2026-12-11": [
@@ -1646,20 +1646,6 @@
                 "short_name": "Fkwoit (zp)",
                 "teacher": "mgr Arkadiusz Gdula",
                 "room": "Szpital_Leg_02"
-            },
-            {
-                "time": "11:45-13:15",
-                "class_name": "Trening zdrowotny (ćw)",
-                "short_name": "Tz (ćw)",
-                "teacher": "dr Katarzyna Lisowska",
-                "room": "A057 - Aerobik"
-            },
-            {
-                "time": "13:30-15:00",
-                "class_name": "Trening zdrowotny (ćw)",
-                "short_name": "Tz (ćw)",
-                "teacher": "dr Katarzyna Lisowska",
-                "room": "A057 - Aerobik"
             }
         ],
         "Wtorek 2026-12-22": [
@@ -1882,6 +1868,20 @@
                 "short_name": "Kpfwr (zp)",
                 "teacher": "mgr Jakub Mitka",
                 "room": "A326"
+            },
+            {
+                "time": "15:15-16:45",
+                "class_name": "Trening zdrowotny (ćw)",
+                "short_name": "Tz (ćw)",
+                "teacher": "dr Katarzyna Lisowska",
+                "room": "A33"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Trening zdrowotny (ćw)",
+                "short_name": "Tz (ćw)",
+                "teacher": "dr Katarzyna Lisowska",
+                "room": "A057 - Aerobik"
             }
         ],
         "Czwartek 2027-01-14": [
