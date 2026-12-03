@@ -1444,13 +1444,6 @@
                 "room": "C322"
             },
             {
-                "time": "13:30-15:00",
-                "class_name": "Psychologia (ćw)",
-                "short_name": "Psych (ćw)",
-                "teacher": "dr Małgorzata Buchla",
-                "room": "A36"
-            },
-            {
                 "time": "15:15-16:45",
                 "class_name": "Zasoby i system informacji w ochronie zdrowia (ćw)",
                 "short_name": "Zisiwoz (ćw)",
@@ -1712,6 +1705,13 @@
         ],
         "Poniedziałek 2026-12-21": [
             {
+                "time": "08:15-09:45",
+                "class_name": "Psychologia (ćw)",
+                "short_name": "Psych (ćw)",
+                "teacher": "dr Małgorzata Buchla",
+                "room": "A245"
+            },
+            {
                 "time": "10:00-11:30",
                 "class_name": "Pedagogika (ćw)",
                 "short_name": "Pedag (ćw)",
@@ -1956,21 +1956,21 @@
                 "class_name": "Podstawy pielęgniarstwa (lab)",
                 "short_name": "Pp (lab)",
                 "teacher": "mgr Beata Turkiewicz",
-                "room": "A118 (MCSM-UT)"
+                "room": "A104 (MCSM-UP)"
             },
             {
                 "time": "17:00-18:30",
                 "class_name": "Podstawy pielęgniarstwa (lab)",
                 "short_name": "Pp (lab)",
                 "teacher": "mgr Beata Turkiewicz",
-                "room": "A118 (MCSM-UT)"
+                "room": "A104 (MCSM-UP)"
             },
             {
                 "time": "18:45-20:15",
                 "class_name": "Podstawy pielęgniarstwa (lab)",
                 "short_name": "Pp (lab)",
                 "teacher": "mgr Beata Turkiewicz",
-                "room": "A118 (MCSM-UT)"
+                "room": "A104 (MCSM-UP)"
             }
         ]
     }

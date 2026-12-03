@@ -1346,13 +1346,6 @@
         ],
         "Środa 2026-12-09": [
             {
-                "time": "15:15-16:45",
-                "class_name": "Żywienie w zaburzeniach metabolicznych (wyk)",
-                "short_name": "Żwzm (wyk)",
-                "teacher": "mgr Marzena Witek",
-                "room": "Online_108"
-            },
-            {
                 "time": "17:00-18:30",
                 "class_name": "Żywienie człowieka w chorobach autoimmunologicznych (wyk)",
                 "short_name": "Żcwca (wyk)",
@@ -1505,6 +1498,13 @@
                 "class_name": "Alergeny pokarmowe (wyk)",
                 "short_name": "Ap (wyk)",
                 "teacher": "dr inż. Iwona Twarogowska-Wielesik",
+                "room": "Online_06"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Żywienie w zaburzeniach metabolicznych (wyk)",
+                "short_name": "Żwzm (wyk)",
+                "teacher": "mgr Marzena Witek",
                 "room": "Online_06"
             }
         ],

@@ -803,6 +803,20 @@
                 "short_name": "Nim (wt)",
                 "teacher": "dr Agnieszka Kos",
                 "room": "C212"
+            },
+            {
+                "time": "17:15-18:45",
+                "class_name": "Seminarium dyplomowe (sem)",
+                "short_name": "Sd (sem)",
+                "teacher": "dr Waldemar Bochenek",
+                "room": "C202"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Seminarium dyplomowe (sem)",
+                "short_name": "Sd (sem)",
+                "teacher": "dr Waldemar Bochenek",
+                "room": "C202"
             }
         ],
         "Poniedziałek 2026-12-14": [
@@ -1077,15 +1091,15 @@
                 "time": "15:30-17:00",
                 "class_name": "Seminarium dyplomowe (sem)",
                 "short_name": "Sd (sem)",
-                "teacher": "dr Waldemar Bochenek / dr Jakub Rzucidło / dr Marcin Sieja",
-                "room": "C129 / A2 / C324"
+                "teacher": "dr Jakub Rzucidło / dr Marcin Sieja",
+                "room": "A2 / C324"
             },
             {
                 "time": "17:15-18:45",
                 "class_name": "Seminarium dyplomowe (sem)",
                 "short_name": "Sd (sem)",
-                "teacher": "dr Waldemar Bochenek / dr Jakub Rzucidło / dr Marcin Sieja",
-                "room": "C129 / A2 / C324"
+                "teacher": "dr Jakub Rzucidło / dr Marcin Sieja",
+                "room": "A2 / C324"
             }
         ],
         "Niedziela 2027-01-24": [

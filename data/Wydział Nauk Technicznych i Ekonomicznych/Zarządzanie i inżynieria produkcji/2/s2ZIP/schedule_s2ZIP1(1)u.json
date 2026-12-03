@@ -983,13 +983,6 @@
         ],
         "Niedziela 2026-12-13": [
             {
-                "time": "08:15-09:45",
-                "class_name": "Podstawy projektowania inżynierskiego (p)",
-                "short_name": "Ppi (p)",
-                "teacher": "mgr inż. Krzysztof Kolbusz",
-                "room": "A217"
-            },
-            {
                 "time": "10:00-11:30",
                 "class_name": "Podstawy projektowania inżynierskiego (p)",
                 "short_name": "Ppi (p)",
@@ -1331,6 +1324,13 @@
         ],
         "Środa 2027-01-20": [
             {
+                "time": "15:15-16:45",
+                "class_name": "Podstawy projektowania inżynierskiego (p)",
+                "short_name": "Ppi (p)",
+                "teacher": "mgr inż. Krzysztof Kolbusz",
+                "room": "A141"
+            },
+            {
                 "time": "17:00-18:30",
                 "class_name": "Zarządzanie produkcją i usługami (wyk)",
                 "short_name": "Zpiu (wyk)",
@@ -1388,7 +1388,7 @@
                 "class_name": "Język obcy (ćw)",
                 "short_name": "Jo (ćw)",
                 "teacher": "mgr Iwona Chrzan-Filipowska / mgr Izabela Selera",
-                "room": "C129 / D17"
+                "room": "C129 / A245"
             },
             {
                 "time": "13:45-15:15",

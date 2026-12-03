@@ -1185,13 +1185,6 @@
                 "room": "C14"
             },
             {
-                "time": "15:15-16:45",
-                "class_name": "Podstawy pinopresury* (ćw)",
-                "short_name": "Pp (ćw)",
-                "teacher": "mgr Monika Kamieniecka",
-                "room": "A324"
-            },
-            {
                 "time": "17:00-18:30",
                 "class_name": "Fizjologia ( fizj. ogólna, fizj. wysiłku fizycznego, fizjologia bólu, diagnostyka fizjologiczna ) (ćw)",
                 "short_name": "F(fofwffbdf) (ćw)",
@@ -1375,13 +1368,6 @@
                 "short_name": "Mwob (ćw)",
                 "teacher": "mgr Martyna Malinka",
                 "room": "A6"
-            },
-            {
-                "time": "15:15-16:45",
-                "class_name": "Podstawy pinopresury* (ćw)",
-                "short_name": "Pp (ćw)",
-                "teacher": "mgr Monika Kamieniecka",
-                "room": "A324"
             }
         ],
         "Wtorek 2026-12-15": [
@@ -1398,6 +1384,13 @@
                 "short_name": "Fwf (ćw)",
                 "teacher": "mgr Małgorzata Krzemień",
                 "room": "A14"
+            },
+            {
+                "time": "11:45-13:15",
+                "class_name": "Podstawy pinopresury* (ćw)",
+                "short_name": "Pp (ćw)",
+                "teacher": "mgr Monika Kamieniecka",
+                "room": "A146"
             },
             {
                 "time": "13:30-15:00",
@@ -1603,6 +1596,20 @@
                 "room": "C14"
             },
             {
+                "time": "15:15-16:45",
+                "class_name": "Podstawy logopedii* (ćw)",
+                "short_name": "Pl (ćw)",
+                "teacher": "dr Renata Myrna-Bekas",
+                "room": "A32"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Podstawy logopedii* (ćw)",
+                "short_name": "Pl (ćw)",
+                "teacher": "dr Renata Myrna-Bekas",
+                "room": "A32"
+            },
+            {
                 "time": "18:45-20:15",
                 "class_name": "Anatomia rentgenowska (wyk)",
                 "short_name": "Ar (wyk)",
@@ -1627,20 +1634,6 @@
             }
         ],
         "Środa 2027-01-13": [
-            {
-                "time": "11:45-13:15",
-                "class_name": "Podstawy logopedii* (ćw)",
-                "short_name": "Pl (ćw)",
-                "teacher": "dr Renata Myrna-Bekas",
-                "room": "A31"
-            },
-            {
-                "time": "13:30-15:00",
-                "class_name": "Podstawy logopedii* (ćw)",
-                "short_name": "Pl (ćw)",
-                "teacher": "dr Renata Myrna-Bekas",
-                "room": "A31"
-            },
             {
                 "time": "15:15-16:45",
                 "class_name": "Kinezyterapia (zp)",
@@ -1676,6 +1669,13 @@
                 "class_name": "Masaż w odnowie biologicznej (ćw)",
                 "short_name": "Mwob (ćw)",
                 "teacher": "mgr Martyna Malinka",
+                "room": "A6"
+            },
+            {
+                "time": "13:30-15:00",
+                "class_name": "Podstawy pinopresury* (ćw)",
+                "short_name": "Pp (ćw)",
+                "teacher": "mgr Monika Kamieniecka",
                 "room": "A6"
             },
             {

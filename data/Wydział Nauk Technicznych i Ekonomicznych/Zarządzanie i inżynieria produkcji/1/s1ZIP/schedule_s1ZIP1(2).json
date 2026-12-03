@@ -838,13 +838,6 @@
                 "room": "C113"
             },
             {
-                "time": "17:00-18:30",
-                "class_name": "Technologie informacyjne i sztuczna inteligencja (lab)",
-                "short_name": "Tiisi (lab)",
-                "teacher": "mgr inż. Zdzisław Pawelec",
-                "room": "A218"
-            },
-            {
                 "time": "18:45-20:15",
                 "class_name": "Informatyka - bazy danych (lab)",
                 "short_name": "I-bd (lab)",
@@ -903,6 +896,13 @@
                 "short_name": "Chemi (lab)",
                 "teacher": "mgr inż. Agnieszka Paszyn",
                 "room": "C23"
+            },
+            {
+                "time": "15:15-16:45",
+                "class_name": "Technologie informacyjne i sztuczna inteligencja (lab)",
+                "short_name": "Tiisi (lab)",
+                "teacher": "mgr inż. Zdzisław Pawelec",
+                "room": "A242"
             }
         ],
         "Czwartek 2026-12-17": [

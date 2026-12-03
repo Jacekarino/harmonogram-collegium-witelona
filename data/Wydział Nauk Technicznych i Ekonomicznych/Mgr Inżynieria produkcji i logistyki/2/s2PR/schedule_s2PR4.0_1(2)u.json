@@ -968,20 +968,6 @@
                 "room": "A145"
             },
             {
-                "time": "11:45-13:15",
-                "class_name": "Automatyzacja i robotyzacja (lab)",
-                "short_name": "Air (lab)",
-                "teacher": "dr inż. Rafał Więcławek",
-                "room": "C312"
-            },
-            {
-                "time": "13:45-15:15",
-                "class_name": "Automatyzacja i robotyzacja (lab)",
-                "short_name": "Air (lab)",
-                "teacher": "dr inż. Rafał Więcławek",
-                "room": "C312"
-            },
-            {
                 "time": "15:30-17:00",
                 "class_name": "Digitalizacja produkcji i produktu (lab)",
                 "short_name": "Dpip (lab)",
@@ -1153,6 +1139,13 @@
                 "room": "A145"
             },
             {
+                "time": "15:30-17:00",
+                "class_name": "Automatyzacja i robotyzacja (lab)",
+                "short_name": "Air (lab)",
+                "teacher": "dr inż. Rafał Więcławek",
+                "room": "C312"
+            },
+            {
                 "time": "17:15-18:45",
                 "class_name": "Projekt przemysłowy (p)",
                 "short_name": "Pp (p)",
@@ -1259,6 +1252,13 @@
                 "short_name": "Air (lab)",
                 "teacher": "dr inż. Rafał Więcławek",
                 "room": "C312"
+            },
+            {
+                "time": "15:30-17:00",
+                "class_name": "Automatyzacja i robotyzacja (lab)",
+                "short_name": "Air (lab)",
+                "teacher": "dr inż. Rafał Więcławek",
+                "room": "C209"
             },
             {
                 "time": "17:15-18:45",

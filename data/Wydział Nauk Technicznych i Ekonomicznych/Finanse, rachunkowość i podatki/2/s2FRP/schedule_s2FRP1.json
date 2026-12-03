@@ -518,20 +518,6 @@
         ],
         "Czwartek 2026-11-26": [
             {
-                "time": "08:15-09:45",
-                "class_name": "Bankowość (wt)",
-                "short_name": "Banko (wt)",
-                "teacher": "mgr Nadine Bednarz",
-                "room": "A143"
-            },
-            {
-                "time": "10:00-11:30",
-                "class_name": "Bankowość (wt)",
-                "short_name": "Banko (wt)",
-                "teacher": "mgr Nadine Bednarz",
-                "room": "A143"
-            },
-            {
                 "time": "11:45-13:15",
                 "class_name": "Finanse publiczne (ćw)",
                 "short_name": "Fp (ćw)",
@@ -650,6 +636,13 @@
                 "short_name": "Jo (ćw)",
                 "teacher": "mgr Monika Florek",
                 "room": "A13"
+            },
+            {
+                "time": "11:45-13:15",
+                "class_name": "Finanse publiczne (ćw)",
+                "short_name": "Fp (ćw)",
+                "teacher": "mgr Jerzy Ulewski",
+                "room": "C201"
             }
         ],
         "Środa 2026-12-09": [
@@ -680,16 +673,23 @@
                 "short_name": "Mf (wt)",
                 "teacher": "dr Bogumiła Wątorek",
                 "room": "A143"
+            },
+            {
+                "time": "15:15-16:45",
+                "class_name": "Bankowość (wt)",
+                "short_name": "Banko (wt)",
+                "teacher": "mgr Nadine Bednarz",
+                "room": "A143"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Bankowość (wt)",
+                "short_name": "Banko (wt)",
+                "teacher": "mgr Nadine Bednarz",
+                "room": "A143"
             }
         ],
         "Czwartek 2026-12-10": [
-            {
-                "time": "10:00-11:30",
-                "class_name": "Finanse publiczne (ćw)",
-                "short_name": "Fp (ćw)",
-                "teacher": "mgr Jerzy Ulewski",
-                "room": "C201"
-            },
             {
                 "time": "11:45-13:15",
                 "class_name": "Bankowość (wt)",

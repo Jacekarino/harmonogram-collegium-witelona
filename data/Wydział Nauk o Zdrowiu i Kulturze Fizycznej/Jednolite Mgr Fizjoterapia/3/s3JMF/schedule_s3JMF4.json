@@ -1275,20 +1275,6 @@
                 "short_name": "Jo (ćw)",
                 "teacher": "mgr Monika Florek / mgr Magdalena Szylar",
                 "room": "A12 / D17"
-            },
-            {
-                "time": "15:15-16:45",
-                "class_name": "Kliniczne podstawy fizjoterapii w onkologii i medycynie paliatywnej (wyk)",
-                "short_name": "Kpfwoimp (wyk)",
-                "teacher": "prof. dr hab. Marian Gabryś",
-                "room": "A36"
-            },
-            {
-                "time": "17:00-18:30",
-                "class_name": "Kliniczne podstawy fizjoterapii w ginekologii i położnictwie (wyk)",
-                "short_name": "Kpfwgip (wyk)",
-                "teacher": "prof. dr hab. Marian Gabryś",
-                "room": "A36"
             }
         ],
         "Środa 2026-12-02": [
@@ -1328,27 +1314,6 @@
                 "short_name": "Fkwp (zp)",
                 "teacher": "dr Łukasz Rogowski",
                 "room": "Szpital_Leg_06"
-            },
-            {
-                "time": "13:30-15:00",
-                "class_name": "Fizjoterapia kliniczna w neurologii i neurochirurgii (zp)",
-                "short_name": "Fkwnin (zp)",
-                "teacher": "mgr Weronika Siewiera",
-                "room": "Szpital_Leg_07"
-            },
-            {
-                "time": "15:15-16:45",
-                "class_name": "Fizjoterapia kliniczna w neurologii i neurochirurgii (zp)",
-                "short_name": "Fkwnin (zp)",
-                "teacher": "mgr Weronika Siewiera",
-                "room": "Szpital_Leg_07"
-            },
-            {
-                "time": "17:00-18:30",
-                "class_name": "Fizjoterapia kliniczna w neurologii i neurochirurgii (zp)",
-                "short_name": "Fkwnin (zp)",
-                "teacher": "mgr Weronika Siewiera",
-                "room": "Szpital_Leg_07"
             }
         ],
         "Piątek 2026-12-04": [
@@ -1374,6 +1339,29 @@
                 "room": "A326"
             }
         ],
+        "Poniedziałek 2026-12-07": [
+            {
+                "time": "15:15-16:45",
+                "class_name": "Fizjoterapia kliniczna w neurologii i neurochirurgii (zp)",
+                "short_name": "Fkwnin (zp)",
+                "teacher": "mgr Weronika Siewiera",
+                "room": "Szpital_Leg_05"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Fizjoterapia kliniczna w neurologii i neurochirurgii (zp)",
+                "short_name": "Fkwnin (zp)",
+                "teacher": "mgr Weronika Siewiera",
+                "room": "Szpital_Leg_05"
+            },
+            {
+                "time": "18:45-20:15",
+                "class_name": "Fizjoterapia kliniczna w neurologii i neurochirurgii (zp)",
+                "short_name": "Fkwnin (zp)",
+                "teacher": "mgr Weronika Siewiera",
+                "room": "Szpital_Leg_05"
+            }
+        ],
         "Wtorek 2026-12-08": [
             {
                 "time": "08:15-09:45",
@@ -1387,7 +1375,7 @@
                 "class_name": "Kliniczne podstawy fizjoterapii w geriatrii (wyk)",
                 "short_name": "Kpfwg (wyk)",
                 "teacher": "dr  Barbara Cieślik",
-                "room": "A36"
+                "room": "C113"
             },
             {
                 "time": "11:45-13:15",
@@ -1480,11 +1468,25 @@
         ],
         "Piątek 2026-12-11": [
             {
+                "time": "08:15-09:45",
+                "class_name": "Kliniczne podstawy fizjoterapii w onkologii i medycynie paliatywnej (wyk)",
+                "short_name": "Kpfwoimp (wyk)",
+                "teacher": "prof. dr hab. Marian Gabryś",
+                "room": "A245"
+            },
+            {
                 "time": "10:00-11:30",
                 "class_name": "Fizjoterapia kliniczna w kardiologii i kardiochirurgii (wyk)",
                 "short_name": "Fkwkik (wyk)",
                 "teacher": "dr  Barbara Cieślik",
-                "room": "A36"
+                "room": "A212"
+            },
+            {
+                "time": "11:45-13:15",
+                "class_name": "Kliniczne podstawy fizjoterapii w ginekologii i położnictwie (wyk)",
+                "short_name": "Kpfwgip (wyk)",
+                "teacher": "prof. dr hab. Marian Gabryś",
+                "room": "A245"
             },
             {
                 "time": "13:30-15:00",
@@ -1657,14 +1659,14 @@
                 "class_name": "Kliniczne podstawy fizjoterapii w ginekologii i położnictwie (zp)",
                 "short_name": "Kpfwgip (zp)",
                 "teacher": "mgr Anna Czapulak-Jabłońska",
-                "room": "A324"
+                "room": "A314"
             },
             {
                 "time": "17:00-18:30",
                 "class_name": "Kliniczne podstawy fizjoterapii w ginekologii i położnictwie (zp)",
                 "short_name": "Kpfwgip (zp)",
                 "teacher": "mgr Anna Czapulak-Jabłońska",
-                "room": "A324"
+                "room": "A314"
             }
         ],
         "Wtorek 2026-12-22": [

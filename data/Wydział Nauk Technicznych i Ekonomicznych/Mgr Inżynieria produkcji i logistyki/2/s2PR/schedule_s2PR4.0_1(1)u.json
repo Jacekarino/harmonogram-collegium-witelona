@@ -989,13 +989,6 @@
                 "room": "A213"
             },
             {
-                "time": "15:30-17:00",
-                "class_name": "Automatyzacja i robotyzacja (lab)",
-                "short_name": "Air (lab)",
-                "teacher": "dr inż. Rafał Więcławek",
-                "room": "C312"
-            },
-            {
                 "time": "17:15-18:45",
                 "class_name": "Automatyzacja i robotyzacja (lab)",
                 "short_name": "Air (lab)",
@@ -1310,6 +1303,13 @@
                 "short_name": "Siwp (lab)",
                 "teacher": "mgr inż. Zdzisław Pawelec",
                 "room": "A244"
+            },
+            {
+                "time": "13:45-15:15",
+                "class_name": "Automatyzacja i robotyzacja (lab)",
+                "short_name": "Air (lab)",
+                "teacher": "dr inż. Rafał Więcławek",
+                "room": "C312"
             },
             {
                 "time": "15:30-17:00",

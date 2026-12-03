@@ -1603,6 +1603,20 @@
                 "room": "C14"
             },
             {
+                "time": "15:15-16:45",
+                "class_name": "Podstawy logopedii* (ćw)",
+                "short_name": "Pl (ćw)",
+                "teacher": "dr Renata Myrna-Bekas",
+                "room": "A32"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Podstawy logopedii* (ćw)",
+                "short_name": "Pl (ćw)",
+                "teacher": "dr Renata Myrna-Bekas",
+                "room": "A32"
+            },
+            {
                 "time": "18:45-20:15",
                 "class_name": "Anatomia rentgenowska (wyk)",
                 "short_name": "Ar (wyk)",
@@ -1640,20 +1654,6 @@
                 "short_name": "Kk (ćw)",
                 "teacher": "dr Katarzyna Lisowska",
                 "room": "C322"
-            },
-            {
-                "time": "11:45-13:15",
-                "class_name": "Podstawy logopedii* (ćw)",
-                "short_name": "Pl (ćw)",
-                "teacher": "dr Renata Myrna-Bekas",
-                "room": "A31"
-            },
-            {
-                "time": "13:30-15:00",
-                "class_name": "Podstawy logopedii* (ćw)",
-                "short_name": "Pl (ćw)",
-                "teacher": "dr Renata Myrna-Bekas",
-                "room": "A31"
             }
         ],
         "Czwartek 2027-01-14": [

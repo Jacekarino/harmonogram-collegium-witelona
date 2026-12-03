@@ -599,7 +599,7 @@
                 "class_name": "Podstawy chemii z biochemią (ćw)",
                 "short_name": "Pczb (ćw)",
                 "teacher": "mgr inż. Agnieszka Paszyn",
-                "room": "C23"
+                "room": "D1"
             },
             {
                 "time": "10:00-11:30",
@@ -614,43 +614,6 @@
                 "short_name": "Ki (ćw)",
                 "teacher": "dr Katarzyna Lisowska",
                 "room": "C322"
-            }
-        ],
-        "Niedziela 2026-12-06": [
-            {
-                "time": "11:45-13:15",
-                "class_name": "Kosmetologia pielęgnacyjna (wyk)",
-                "short_name": "Kp (wyk)",
-                "teacher": "mgr Beata Anaya Diaz",
-                "room": "A36"
-            },
-            {
-                "time": "13:45-15:15",
-                "class_name": "Wizaż i stylizacja (ćw)",
-                "short_name": "Wis (ćw)",
-                "teacher": "mgr Beata Anaya Diaz",
-                "room": "A322"
-            },
-            {
-                "time": "15:30-17:00",
-                "class_name": "Wizaż i stylizacja (ćw)",
-                "short_name": "Wis (ćw)",
-                "teacher": "mgr Beata Anaya Diaz",
-                "room": "A322"
-            },
-            {
-                "time": "17:15-18:45",
-                "class_name": "Wizaż i stylizacja (ćw)",
-                "short_name": "Wis (ćw)",
-                "teacher": "mgr Beata Anaya Diaz",
-                "room": "A322"
-            },
-            {
-                "time": "19:00-20:30",
-                "class_name": "Wizaż i stylizacja (ćw)",
-                "short_name": "Wis (ćw)",
-                "teacher": "mgr Beata Anaya Diaz",
-                "room": "A322"
             }
         ],
         "Piątek 2026-12-18": [
@@ -682,14 +645,14 @@
                 "class_name": "Podstawy chemii z biochemią (ćw)",
                 "short_name": "Pczb (ćw)",
                 "teacher": "mgr inż. Agnieszka Paszyn",
-                "room": "C23"
+                "room": "D1"
             },
             {
                 "time": "10:00-11:30",
                 "class_name": "Podstawy chemii z biochemią (ćw)",
                 "short_name": "Pczb (ćw)",
                 "teacher": "mgr inż. Agnieszka Paszyn",
-                "room": "C23"
+                "room": "D1"
             },
             {
                 "time": "11:45-13:15",
@@ -704,6 +667,13 @@
                 "short_name": "Pz (ćw)",
                 "teacher": "mgr Zbigniew Tracz",
                 "room": "C125"
+            },
+            {
+                "time": "15:30-17:00",
+                "class_name": "Kosmetologia pielęgnacyjna (wyk)",
+                "short_name": "Kp (wyk)",
+                "teacher": "mgr Beata Anaya Diaz",
+                "room": "A143"
             }
         ],
         "Niedziela 2026-12-20": [
@@ -782,6 +752,27 @@
                 "short_name": "Mzhipz (lab)",
                 "teacher": "dr Małgorzata Jusiakowska - Piputa",
                 "room": "D18"
+            },
+            {
+                "time": "15:30-17:00",
+                "class_name": "Wizaż i stylizacja (ćw)",
+                "short_name": "Wis (ćw)",
+                "teacher": "mgr Beata Anaya Diaz",
+                "room": "A322"
+            },
+            {
+                "time": "17:15-18:45",
+                "class_name": "Wizaż i stylizacja (ćw)",
+                "short_name": "Wis (ćw)",
+                "teacher": "mgr Beata Anaya Diaz",
+                "room": "A322"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Wizaż i stylizacja (ćw)",
+                "short_name": "Wis (ćw)",
+                "teacher": "mgr Beata Anaya Diaz",
+                "room": "A322"
             }
         ],
         "Piątek 2027-01-22": [
@@ -849,6 +840,13 @@
                 "short_name": "Mzhipz (lab)",
                 "teacher": "dr Małgorzata Jusiakowska - Piputa",
                 "room": "D18"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Wizaż i stylizacja (ćw)",
+                "short_name": "Wis (ćw)",
+                "teacher": "mgr Beata Anaya Diaz",
+                "room": "A322"
             }
         ]
     }

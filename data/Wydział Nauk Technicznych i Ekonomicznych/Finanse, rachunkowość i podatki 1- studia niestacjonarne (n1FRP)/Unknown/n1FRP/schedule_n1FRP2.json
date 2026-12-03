@@ -463,6 +463,15 @@
                 "room": "A212"
             }
         ],
+        "Piątek 2027-01-08": [
+            {
+                "time": "18:45-20:15",
+                "class_name": "Moduł humanistyczny (wyk)",
+                "short_name": "Mh (wyk)",
+                "teacher": "dr Leszek Kędzierski",
+                "room": "Online_03"
+            }
+        ],
         "Sobota 2027-01-09": [
             {
                 "time": "11:45-13:15",
@@ -491,6 +500,15 @@
                 "short_name": "Mdw (wt)",
                 "teacher": "dr Krzysztof Radkowski / mgr Irena Izbiańska",
                 "room": "C210 / A242"
+            }
+        ],
+        "Niedziela 2027-01-10": [
+            {
+                "time": "15:30-17:00",
+                "class_name": "Moduł humanistyczny (wyk)",
+                "short_name": "Mh (wyk)",
+                "teacher": "dr Leszek Kędzierski",
+                "room": "Online_01"
             }
         ],
         "Sobota 2027-01-16": [
