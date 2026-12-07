@@ -1202,13 +1202,6 @@
                 "room": "E1"
             },
             {
-                "time": "13:30-15:00",
-                "class_name": "Samoobrona* (ćw)",
-                "short_name": "Samoo (ćw)",
-                "teacher": "mgr Łukasz Stawarz",
-                "room": "A33"
-            },
-            {
                 "time": "15:15-16:45",
                 "class_name": "Biochemia (ćw)",
                 "short_name": "Bioch (ćw)",
@@ -1493,6 +1486,13 @@
                 "short_name": "Fo (wyk)",
                 "teacher": "dr Katarzyna Siwek",
                 "room": "A144"
+            },
+            {
+                "time": "15:15-16:45",
+                "class_name": "Samoobrona* (ćw)",
+                "short_name": "Samoo (ćw)",
+                "teacher": "mgr Łukasz Stawarz",
+                "room": "A33"
             }
         ],
         "Środa 2027-01-13": [

@@ -1071,13 +1071,6 @@
         ],
         "Czwartek 2027-01-07": [
             {
-                "time": "15:15-16:45",
-                "class_name": "Podstawy metodologii badań w naukach społecznych (wyk)",
-                "short_name": "Pmbwns (wyk)",
-                "teacher": "dr Wojciech Mucha",
-                "room": "Online_04"
-            },
-            {
                 "time": "17:00-18:30",
                 "class_name": "Język obcy (ćw)",
                 "short_name": "Jo (ćw)",
@@ -1090,6 +1083,15 @@
                 "short_name": "Jo (ćw)",
                 "teacher": "mgr Filip Kostek / mgr Monika Florek",
                 "room": "Online_07 / Online_08"
+            }
+        ],
+        "Piątek 2027-01-08": [
+            {
+                "time": "17:00-18:30",
+                "class_name": "Podstawy metodologii badań w naukach społecznych (wyk)",
+                "short_name": "Pmbwns (wyk)",
+                "teacher": "dr Wojciech Mucha",
+                "room": "Online_03"
             }
         ],
         "Wtorek 2027-01-12": [

@@ -1161,23 +1161,9 @@
                 "short_name": "Fipz (wyk)",
                 "teacher": "dr Grażyna Sondel",
                 "room": "A14"
-            },
-            {
-                "time": "15:15-16:45",
-                "class_name": "Samoobrona* (ćw)",
-                "short_name": "Samoo (ćw)",
-                "teacher": "mgr Łukasz Stawarz",
-                "room": "A33"
             }
         ],
         "Wtorek 2026-12-08": [
-            {
-                "time": "13:30-15:00",
-                "class_name": "Samoobrona* (ćw)",
-                "short_name": "Samoo (ćw)",
-                "teacher": "mgr Łukasz Stawarz",
-                "room": "A33"
-            },
             {
                 "time": "15:15-16:45",
                 "class_name": "Biochemia (ćw)",
@@ -1230,13 +1216,6 @@
                 "short_name": "A(if (ćw)",
                 "teacher": "dr Monika Stanaszek",
                 "room": "C322"
-            },
-            {
-                "time": "15:15-16:45",
-                "class_name": "Samoobrona* (ćw)",
-                "short_name": "Samoo (ćw)",
-                "teacher": "mgr Łukasz Stawarz",
-                "room": "A33"
             },
             {
                 "time": "18:45-20:15",
@@ -1485,6 +1464,20 @@
         ],
         "Wtorek 2027-01-12": [
             {
+                "time": "10:00-11:30",
+                "class_name": "Samoobrona* (ćw)",
+                "short_name": "Samoo (ćw)",
+                "teacher": "mgr Łukasz Stawarz",
+                "room": "A33"
+            },
+            {
+                "time": "11:45-13:15",
+                "class_name": "Samoobrona* (ćw)",
+                "short_name": "Samoo (ćw)",
+                "teacher": "mgr Łukasz Stawarz",
+                "room": "A33"
+            },
+            {
                 "time": "13:30-15:00",
                 "class_name": "Biochemia (ćw)",
                 "short_name": "Bioch (ćw)",
@@ -1502,6 +1495,13 @@
         "Środa 2027-01-13": [
             {
                 "time": "08:15-09:45",
+                "class_name": "Samoobrona* (ćw)",
+                "short_name": "Samoo (ćw)",
+                "teacher": "mgr Łukasz Stawarz",
+                "room": "A33"
+            },
+            {
+                "time": "10:00-11:30",
                 "class_name": "Samoobrona* (ćw)",
                 "short_name": "Samoo (ćw)",
                 "teacher": "mgr Łukasz Stawarz",
