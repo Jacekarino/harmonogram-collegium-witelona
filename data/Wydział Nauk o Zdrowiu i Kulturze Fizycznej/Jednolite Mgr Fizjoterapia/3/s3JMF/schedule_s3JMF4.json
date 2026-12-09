@@ -1482,13 +1482,6 @@
                 "room": "A212"
             },
             {
-                "time": "11:45-13:15",
-                "class_name": "Kliniczne podstawy fizjoterapii w ginekologii i położnictwie (wyk)",
-                "short_name": "Kpfwgip (wyk)",
-                "teacher": "prof. dr hab. Marian Gabryś",
-                "room": "A245"
-            },
-            {
                 "time": "13:30-15:00",
                 "class_name": "Trening zdrowotny (ćw)",
                 "short_name": "Tz (ćw)",
@@ -1877,6 +1870,13 @@
                 "short_name": "Kpfwg (wyk)",
                 "teacher": "dr  Barbara Cieślik",
                 "room": "A36"
+            },
+            {
+                "time": "15:15-16:45",
+                "class_name": "Kliniczne podstawy fizjoterapii w ginekologii i położnictwie (wyk)",
+                "short_name": "Kpfwgip (wyk)",
+                "teacher": "prof. dr hab. Marian Gabryś",
+                "room": "A144"
             }
         ],
         "Piątek 2027-01-15": [

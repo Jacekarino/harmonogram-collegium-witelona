@@ -1651,17 +1651,24 @@
                 "room": "RCZ_Lubin_01"
             },
             {
+                "time": "15:15-16:45",
+                "class_name": "Pielęgniarstwo w opiece długoterminowej (zp)",
+                "short_name": "Pwod (zp)",
+                "teacher": "mgr Jowita Hajduk",
+                "room": "RCZ_Lubin_01"
+            },
+            {
                 "time": "17:00-18:30",
-                "class_name": "Geriatria i pielęgniarstwo geriatryczne (zp)",
-                "short_name": "Gipg (zp)",
-                "teacher": "mgr Patryk Moździoch",
+                "class_name": "Pielęgniarstwo w opiece długoterminowej (zp)",
+                "short_name": "Pwod (zp)",
+                "teacher": "mgr Jowita Hajduk",
                 "room": "RCZ_Lubin_01"
             },
             {
                 "time": "18:45-20:15",
-                "class_name": "Geriatria i pielęgniarstwo geriatryczne (zp)",
-                "short_name": "Gipg (zp)",
-                "teacher": "mgr Patryk Moździoch",
+                "class_name": "Pielęgniarstwo w opiece długoterminowej (zp)",
+                "short_name": "Pwod (zp)",
+                "teacher": "mgr Jowita Hajduk",
                 "room": "RCZ_Lubin_01"
             }
         ],
@@ -1874,23 +1881,23 @@
             },
             {
                 "time": "15:15-16:45",
-                "class_name": "Pielęgniarstwo w opiece długoterminowej (zp)",
-                "short_name": "Pwod (zp)",
-                "teacher": "mgr Jowita Hajduk",
+                "class_name": "Geriatria i pielęgniarstwo geriatryczne (zp)",
+                "short_name": "Gipg (zp)",
+                "teacher": "mgr Patryk Moździoch",
                 "room": "RCZ_Lubin_01"
             },
             {
                 "time": "17:00-18:30",
-                "class_name": "Pielęgniarstwo w opiece długoterminowej (zp)",
-                "short_name": "Pwod (zp)",
-                "teacher": "mgr Jowita Hajduk",
+                "class_name": "Geriatria i pielęgniarstwo geriatryczne (zp)",
+                "short_name": "Gipg (zp)",
+                "teacher": "mgr Patryk Moździoch",
                 "room": "RCZ_Lubin_01"
             },
             {
                 "time": "18:45-20:15",
-                "class_name": "Pielęgniarstwo w opiece długoterminowej (zp)",
-                "short_name": "Pwod (zp)",
-                "teacher": "mgr Jowita Hajduk",
+                "class_name": "Geriatria i pielęgniarstwo geriatryczne (zp)",
+                "short_name": "Gipg (zp)",
+                "teacher": "mgr Patryk Moździoch",
                 "room": "RCZ_Lubin_01"
             }
         ],
@@ -2033,15 +2040,6 @@
                 "short_name": "Pwod (zp)",
                 "teacher": "mgr Jowita Hajduk",
                 "room": "RCZ_Lubin_02"
-            }
-        ],
-        "Niedziela 2026-12-27": [
-            {
-                "time": "08:15-09:45",
-                "class_name": "Geriatria i pielęgniarstwo geriatryczne (zp)",
-                "short_name": "Gipg (zp)",
-                "teacher": "mgr Patryk Moździoch",
-                "room": "RCZ_Lubin_01"
             }
         ],
         "Piątek 2027-01-08": [
