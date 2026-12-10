@@ -1038,6 +1038,13 @@
         ],
         "Sobota 2026-12-12": [
             {
+                "time": "08:15-09:45",
+                "class_name": "Ładunkoznawstwo (p)",
+                "short_name": "Ładun (p)",
+                "teacher": "dr inż. Stanisław Kwaśniowski",
+                "room": "A142"
+            },
+            {
                 "time": "10:00-11:30",
                 "class_name": "Projekt inżynierski (p)",
                 "short_name": "Pi (p)",
@@ -1227,21 +1234,14 @@
         ],
         "Sobota 2027-01-09": [
             {
-                "time": "15:30-17:00",
-                "class_name": "Ładunkoznawstwo (p)",
-                "short_name": "Ładun (p)",
-                "teacher": "dr inż. Stanisław Kwaśniowski",
-                "room": "A12"
-            },
-            {
-                "time": "17:15-18:45",
+                "time": "08:15-09:45",
                 "class_name": "Eksploatacja techniczna środków transportu (ćw)",
                 "short_name": "Etśt (ćw)",
                 "teacher": "dr inż. Stanisław Kwaśniowski",
                 "room": "A12"
             },
             {
-                "time": "19:00-20:30",
+                "time": "10:00-11:30",
                 "class_name": "Eksploatacja techniczna środków transportu (ćw)",
                 "short_name": "Etśt (ćw)",
                 "teacher": "dr inż. Stanisław Kwaśniowski",
@@ -1328,21 +1328,21 @@
                 "class_name": "Usługi i centra logistyczne (wyk)",
                 "short_name": "Uicl (wyk)",
                 "teacher": "dr Tomasz Janiak",
-                "room": "A14"
+                "room": "Online_02"
             },
             {
                 "time": "17:00-18:30",
                 "class_name": "Usługi i centra logistyczne (wyk)",
                 "short_name": "Uicl (wyk)",
                 "teacher": "dr Tomasz Janiak",
-                "room": "A14"
+                "room": "Online_02"
             },
             {
                 "time": "18:45-20:15",
                 "class_name": "Innowacje w logistyce i w transporcie (wyk)",
                 "short_name": "Iwliwt (wyk)",
                 "teacher": "dr Tomasz Janiak",
-                "room": "A14"
+                "room": "Online_02"
             }
         ],
         "Piątek 2027-01-15": [

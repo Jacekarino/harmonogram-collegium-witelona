@@ -753,13 +753,6 @@
         ],
         "Sobota 2026-12-12": [
             {
-                "time": "08:15-09:45",
-                "class_name": "Normy techniczne i techniczne aspekty działalności (ćw)",
-                "short_name": "Ntitad (ćw)",
-                "teacher": "dr inż. Stanisław Kwaśniowski",
-                "room": "A142"
-            },
-            {
                 "time": "10:00-11:30",
                 "class_name": "Normy techniczne i techniczne aspekty działalności (ćw)",
                 "short_name": "Ntitad (ćw)",
@@ -779,6 +772,13 @@
                 "short_name": "Pt (wt)",
                 "teacher": "mgr inż. Mariola Drozda",
                 "room": "C329"
+            },
+            {
+                "time": "15:30-17:00",
+                "class_name": "Normy techniczne i techniczne aspekty działalności (ćw)",
+                "short_name": "Ntitad (ćw)",
+                "teacher": "dr inż. Stanisław Kwaśniowski",
+                "room": "A142"
             },
             {
                 "time": "17:15-18:45",
