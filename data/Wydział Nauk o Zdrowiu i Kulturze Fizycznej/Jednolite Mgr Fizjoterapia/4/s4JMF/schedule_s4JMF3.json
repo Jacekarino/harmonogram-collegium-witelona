@@ -1375,13 +1375,6 @@
                 "room": "A212"
             },
             {
-                "time": "10:00-11:30",
-                "class_name": "Diagnostyka funkcjonalna w wieku rozwojowym (zp)",
-                "short_name": "Dfwwr (zp)",
-                "teacher": "mgr Monika Kamieniecka",
-                "room": "A326"
-            },
-            {
                 "time": "11:45-13:15",
                 "class_name": "Adaptowana aktywność fizyczna i sport osób z niepełnosprawnościami (ćw)",
                 "short_name": "Aafisozn (ćw)",
@@ -1618,6 +1611,13 @@
                 "short_name": "Tm (zp)",
                 "teacher": "mgr Martyna Malinka",
                 "room": "A324"
+            },
+            {
+                "time": "11:45-13:15",
+                "class_name": "Diagnostyka funkcjonalna w wieku rozwojowym (zp)",
+                "short_name": "Dfwwr (zp)",
+                "teacher": "mgr Monika Kamieniecka",
+                "room": "A326"
             }
         ],
         "Czwartek 2027-01-07": [

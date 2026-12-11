@@ -1232,13 +1232,6 @@
                 "short_name": "A(if (ćw)",
                 "teacher": "dr Monika Stanaszek",
                 "room": "C322"
-            },
-            {
-                "time": "15:15-16:45",
-                "class_name": "Genetyka (wyk)",
-                "short_name": "Genet (wyk)",
-                "teacher": "dr inż. Ewa Walczak-Chajec",
-                "room": "C113"
             }
         ],
         "Poniedziałek 2026-12-14": [
@@ -1450,6 +1443,13 @@
                 "class_name": "Fizjoterapia ogólna (wyk)",
                 "short_name": "Fo (wyk)",
                 "teacher": "dr Katarzyna Siwek",
+                "room": "A144"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Genetyka (wyk)",
+                "short_name": "Genet (wyk)",
+                "teacher": "dr inż. Ewa Walczak-Chajec",
                 "room": "A144"
             }
         ],

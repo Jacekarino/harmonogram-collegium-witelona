@@ -913,13 +913,6 @@
                 "short_name": "Ez (ćw)",
                 "teacher": "mgr inż. Kamila Ślusarczyk",
                 "room": "A245"
-            },
-            {
-                "time": "18:45-20:15",
-                "class_name": "Seminarium dyplomowe (sem)",
-                "short_name": "Sd (sem)",
-                "teacher": "dr Dariusz Lewera",
-                "room": "C113"
             }
         ],
         "Czwartek 2026-12-17": [
@@ -1082,8 +1075,8 @@
                 "time": "11:45-13:15",
                 "class_name": "Seminarium dyplomowe (sem)",
                 "short_name": "Sd (sem)",
-                "teacher": "dr hab. Romuald M. Łuczyński",
-                "room": "C14"
+                "teacher": "dr hab. Romuald M. Łuczyński / dr Dariusz Lewera",
+                "room": "C14 / A144"
             },
             {
                 "time": "13:45-15:15",
