@@ -931,20 +931,6 @@
                 "short_name": "Sd (sem)",
                 "teacher": "dr Renata Myrna-Bekas",
                 "room": "A31"
-            },
-            {
-                "time": "17:00-18:30",
-                "class_name": "Seminarium dyplomowe (sem)",
-                "short_name": "Sd (sem)",
-                "teacher": "dr Dariusz Lewera",
-                "room": "A31"
-            },
-            {
-                "time": "18:45-20:15",
-                "class_name": "Seminarium dyplomowe (sem)",
-                "short_name": "Sd (sem)",
-                "teacher": "dr Dariusz Lewera",
-                "room": "A31"
             }
         ],
         "Sobota 2026-12-19": [
@@ -1033,6 +1019,22 @@
                 "short_name": "Ez (ćw)",
                 "teacher": "mgr inż. Kamila Ślusarczyk",
                 "room": "C14"
+            }
+        ],
+        "Piątek 2027-01-08": [
+            {
+                "time": "15:15-16:45",
+                "class_name": "Seminarium dyplomowe (sem)",
+                "short_name": "Sd (sem)",
+                "teacher": "dr Dariusz Lewera",
+                "room": "A32"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Seminarium dyplomowe (sem)",
+                "short_name": "Sd (sem)",
+                "teacher": "dr Dariusz Lewera",
+                "room": "A32"
             }
         ],
         "Sobota 2027-01-09": [
