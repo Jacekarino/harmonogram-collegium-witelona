@@ -1035,6 +1035,20 @@
                 "short_name": "Zp (ćw)",
                 "teacher": "mgr Anna Płotnicka-Mieloch",
                 "room": "C212"
+            },
+            {
+                "time": "17:15-18:45",
+                "class_name": "Marketing usług zdrowotnych (ćw)",
+                "short_name": "Muz (ćw)",
+                "teacher": "mgr Anna Płotnicka-Mieloch",
+                "room": "E1"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Marketing usług zdrowotnych (ćw)",
+                "short_name": "Muz (ćw)",
+                "teacher": "mgr Anna Płotnicka-Mieloch",
+                "room": "E1"
             }
         ],
         "Niedziela 2026-12-13": [
@@ -1079,6 +1093,13 @@
                 "short_name": "Mu-A (lab)",
                 "teacher": "dr Katarzyna Siwek",
                 "room": "C322"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Marketing usług zdrowotnych (ćw)",
+                "short_name": "Muz (ćw)",
+                "teacher": "mgr Anna Płotnicka-Mieloch",
+                "room": "A36"
             }
         ],
         "Środa 2026-12-16": [
@@ -1171,27 +1192,6 @@
                 "short_name": "Bc (ćw)",
                 "teacher": "dr Małgorzata Jusiakowska - Piputa",
                 "room": "D17"
-            },
-            {
-                "time": "15:30-17:00",
-                "class_name": "Marketing usług zdrowotnych (ćw)",
-                "short_name": "Muz (ćw)",
-                "teacher": "mgr Anna Płotnicka-Mieloch",
-                "room": "A36"
-            },
-            {
-                "time": "17:15-18:45",
-                "class_name": "Marketing usług zdrowotnych (ćw)",
-                "short_name": "Muz (ćw)",
-                "teacher": "mgr Anna Płotnicka-Mieloch",
-                "room": "A36"
-            },
-            {
-                "time": "19:00-20:30",
-                "class_name": "Marketing usług zdrowotnych (ćw)",
-                "short_name": "Muz (ćw)",
-                "teacher": "mgr Anna Płotnicka-Mieloch",
-                "room": "A36"
             }
         ],
         "Niedziela 2026-12-20": [

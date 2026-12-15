@@ -1186,6 +1186,20 @@
                 "short_name": "Pk (ćw)",
                 "teacher": "mgr Joanna Cyrkot",
                 "room": "A142"
+            },
+            {
+                "time": "17:15-18:45",
+                "class_name": "Wywiad psychologiczny (wt)",
+                "short_name": "Wp (wt)",
+                "teacher": "mgr Dorota Zarzycka",
+                "room": "A145"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Wywiad psychologiczny (wt)",
+                "short_name": "Wp (wt)",
+                "teacher": "mgr Dorota Zarzycka",
+                "room": "A145"
             }
         ],
         "Niedziela 2027-01-10": [
@@ -1216,20 +1230,6 @@
                 "short_name": "Pzep (ćw)",
                 "teacher": "mgr  Diana Celler",
                 "room": "A145"
-            },
-            {
-                "time": "15:30-17:00",
-                "class_name": "Wywiad psychologiczny (wt)",
-                "short_name": "Wp (wt)",
-                "teacher": "mgr Dorota Zarzycka",
-                "room": "A141"
-            },
-            {
-                "time": "17:15-18:45",
-                "class_name": "Wywiad psychologiczny (wt)",
-                "short_name": "Wp (wt)",
-                "teacher": "mgr Dorota Zarzycka",
-                "room": "A141"
             }
         ],
         "Poniedziałek 2027-01-11": [
