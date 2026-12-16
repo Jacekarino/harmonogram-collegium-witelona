@@ -190,20 +190,6 @@
         ],
         "Czwartek 2026-10-22": [
             {
-                "time": "15:15-16:45",
-                "class_name": "Zamówienia publiczne (wyk)",
-                "short_name": "Zp (wyk)",
-                "teacher": "dr Krystian Czarny",
-                "room": "Online_08"
-            },
-            {
-                "time": "17:00-18:30",
-                "class_name": "Zamówienia publiczne (wyk)",
-                "short_name": "Zp (wyk)",
-                "teacher": "dr Krystian Czarny",
-                "room": "Online_08"
-            },
-            {
                 "time": "18:45-20:15",
                 "class_name": "Prawo celne* (wyk)",
                 "short_name": "Pc (wyk)",
@@ -1106,6 +1092,22 @@
                 "short_name": "Pk (wyk)1h [x/-]",
                 "teacher": "dr Jan Doroszczak",
                 "room": "Online_114"
+            }
+        ],
+        "Poniedziałek 2027-01-11": [
+            {
+                "time": "17:00-18:30",
+                "class_name": "Zamówienia publiczne (wyk)",
+                "short_name": "Zp (wyk)",
+                "teacher": "dr Krystian Czarny",
+                "room": "Online_11"
+            },
+            {
+                "time": "18:45-20:15",
+                "class_name": "Zamówienia publiczne (wyk)",
+                "short_name": "Zp (wyk)",
+                "teacher": "dr Krystian Czarny",
+                "room": "Online_11"
             }
         ],
         "Wtorek 2027-01-12": [

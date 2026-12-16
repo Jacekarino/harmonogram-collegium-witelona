@@ -315,20 +315,6 @@
                 "short_name": "Dpp (ćw)",
                 "teacher": "mgr inż. Bartosz Podsiadły",
                 "room": "C210"
-            },
-            {
-                "time": "13:45-15:15",
-                "class_name": "Strategie rozwoju i konkurencji przedsiębiorstwa (ćw)",
-                "short_name": "Srikp (ćw)",
-                "teacher": "dr Sławomir Kłosowski",
-                "room": "C202"
-            },
-            {
-                "time": "15:30-17:00",
-                "class_name": "Strategie rozwoju i konkurencji przedsiębiorstwa (ćw)",
-                "short_name": "Srikp (ćw)",
-                "teacher": "dr Sławomir Kłosowski",
-                "room": "C202"
             }
         ],
         "Niedziela 2026-11-15": [
@@ -656,6 +642,22 @@
                 "short_name": "Psi (wyk)",
                 "teacher": "dr inż. Agata Kirjanów-Błażej",
                 "room": "Online_114"
+            }
+        ],
+        "Sobota 2026-12-19": [
+            {
+                "time": "15:30-17:00",
+                "class_name": "Strategie rozwoju i konkurencji przedsiębiorstwa (ćw)",
+                "short_name": "Srikp (ćw)",
+                "teacher": "dr Sławomir Kłosowski",
+                "room": "C126"
+            },
+            {
+                "time": "17:15-18:45",
+                "class_name": "Strategie rozwoju i konkurencji przedsiębiorstwa (ćw)",
+                "short_name": "Srikp (ćw)",
+                "teacher": "dr Sławomir Kłosowski",
+                "room": "C126"
             }
         ],
         "Wtorek 2026-12-22": [
