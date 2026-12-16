@@ -1012,6 +1012,15 @@
                 "room": "Online_13"
             }
         ],
+        "Poniedziałek 2027-01-11": [
+            {
+                "time": "11:45-13:15",
+                "class_name": "Spotkanie organizacyjnecjo (wyk)",
+                "short_name": "Socjo (wyk)",
+                "teacher": "dr Ewa Groszewska",
+                "room": "A14"
+            }
+        ],
         "Wtorek 2027-01-12": [
             {
                 "time": "08:15-09:45",
@@ -1093,13 +1102,6 @@
             }
         ],
         "Środa 2027-01-20": [
-            {
-                "time": "15:15-16:45",
-                "class_name": "Spotkanie organizacyjnecjo (wyk)",
-                "short_name": "Socjo (wyk)",
-                "teacher": "dr Ewa Groszewska",
-                "room": "A212"
-            },
             {
                 "time": "17:00-18:30",
                 "class_name": "Ochrona własności intelektualnej (wyk)",
