@@ -432,13 +432,6 @@
         ],
         "Sobota 2026-12-19": [
             {
-                "time": "08:15-09:45",
-                "class_name": "Statystyka inżynierska (lab)",
-                "short_name": "Si (lab)",
-                "teacher": "dr inż. Renata Gnitecka",
-                "room": "A244"
-            },
-            {
                 "time": "10:00-11:30",
                 "class_name": "Technologie informacyjne i sztuczna inteligencja (lab)",
                 "short_name": "Tiisi (lab)",
@@ -502,6 +495,13 @@
                 "short_name": "Mater (wyk)",
                 "teacher": "dr inż.  Stefan Kozerski",
                 "room": "Online_10"
+            },
+            {
+                "time": "17:15-18:45",
+                "class_name": "Statystyka inżynierska (lab)",
+                "short_name": "Si (lab)",
+                "teacher": "dr inż. Renata Gnitecka",
+                "room": "Online_01"
             }
         ],
         "Sobota 2027-01-09": [

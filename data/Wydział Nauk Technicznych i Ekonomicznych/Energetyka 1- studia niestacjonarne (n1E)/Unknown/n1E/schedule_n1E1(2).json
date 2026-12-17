@@ -446,13 +446,6 @@
                 "room": "C314"
             },
             {
-                "time": "10:00-11:30",
-                "class_name": "Statystyka inżynierska (lab)",
-                "short_name": "Si (lab)",
-                "teacher": "dr inż. Renata Gnitecka",
-                "room": "A244"
-            },
-            {
                 "time": "11:45-13:15",
                 "class_name": "Materiałoznawstwo (lab)",
                 "short_name": "Mater (lab)",
@@ -516,6 +509,13 @@
                 "short_name": "Mater (wyk)",
                 "teacher": "dr inż.  Stefan Kozerski",
                 "room": "Online_10"
+            },
+            {
+                "time": "19:00-20:30",
+                "class_name": "Statystyka inżynierska (lab)",
+                "short_name": "Si (lab)",
+                "teacher": "dr inż. Renata Gnitecka",
+                "room": "Online_01"
             }
         ],
         "Sobota 2027-01-09": [
