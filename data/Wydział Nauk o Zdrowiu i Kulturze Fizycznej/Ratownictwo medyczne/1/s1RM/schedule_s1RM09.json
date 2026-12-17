@@ -1477,6 +1477,20 @@
                 "short_name": "Ezrm (wyk)",
                 "teacher": "mgr Stanisław Napierała",
                 "room": "A14"
+            },
+            {
+                "time": "17:00-18:30",
+                "class_name": "Biologia i mikrobiologia (ćw)",
+                "short_name": "Bim (ćw)",
+                "teacher": "dr Małgorzata Jusiakowska - Piputa",
+                "room": "D17"
+            },
+            {
+                "time": "18:45-20:15",
+                "class_name": "Biologia i mikrobiologia (ćw)",
+                "short_name": "Bim (ćw)",
+                "teacher": "dr Małgorzata Jusiakowska - Piputa",
+                "room": "D17"
             }
         ],
         "Poniedziałek 2026-12-14": [
@@ -1540,20 +1554,6 @@
             }
         ],
         "Środa 2026-12-16": [
-            {
-                "time": "08:15-09:45",
-                "class_name": "Biologia i mikrobiologia (ćw)",
-                "short_name": "Bim (ćw)",
-                "teacher": "dr Małgorzata Jusiakowska - Piputa",
-                "room": "D17"
-            },
-            {
-                "time": "10:00-11:30",
-                "class_name": "Biologia i mikrobiologia (ćw)",
-                "short_name": "Bim (ćw)",
-                "teacher": "dr Małgorzata Jusiakowska - Piputa",
-                "room": "D17"
-            },
             {
                 "time": "11:45-13:15",
                 "class_name": "Etyka zawodowa ratownika medycznego (wyk)",
