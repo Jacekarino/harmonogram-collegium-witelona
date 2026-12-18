@@ -1112,20 +1112,6 @@
                 "short_name": "1Pm (lab)",
                 "teacher": "mgr inż. Krystian Sadowski",
                 "room": "C327"
-            },
-            {
-                "time": "17:15-18:45",
-                "class_name": "Zarządzanie zasobami ludzkimi w logistyce i w transporcie (wt)",
-                "short_name": "Zzlwliwt (wt)",
-                "teacher": "mgr Bożena Jasiak-Kaczmarek",
-                "room": "C203"
-            },
-            {
-                "time": "19:00-20:30",
-                "class_name": "Zarządzanie zasobami ludzkimi w logistyce i w transporcie (wt)",
-                "short_name": "Zzlwliwt (wt)",
-                "teacher": "mgr Bożena Jasiak-Kaczmarek",
-                "room": "C203"
             }
         ],
         "Poniedziałek 2027-01-11": [
@@ -1264,6 +1250,20 @@
             }
         ],
         "Sobota 2027-01-23": [
+            {
+                "time": "10:00-11:30",
+                "class_name": "Zarządzanie zasobami ludzkimi w logistyce i w transporcie (wt)",
+                "short_name": "Zzlwliwt (wt)",
+                "teacher": "mgr Bożena Jasiak-Kaczmarek",
+                "room": "C203"
+            },
+            {
+                "time": "11:45-13:15",
+                "class_name": "Zarządzanie zasobami ludzkimi w logistyce i w transporcie (wt)",
+                "short_name": "Zzlwliwt (wt)",
+                "teacher": "mgr Bożena Jasiak-Kaczmarek",
+                "room": "C203"
+            },
             {
                 "time": "13:45-15:15",
                 "class_name": "Język obcy (ćw)",
